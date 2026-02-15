@@ -1,0 +1,6 @@
+{
+  "wrong-id": {
+    "fallback": "textarea",
+    "type": "tagName"
+  }
+}
